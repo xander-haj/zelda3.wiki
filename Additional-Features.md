@@ -1,30 +1,27 @@
 Some features have been added that are not supported by the original game.
 
-Secondary item slot on button X (Hold X in inventory to select).
+-Secondary item slot on button X (Hold X in inventory to select).
 
-Displays max rupees, bombs and arrows with yellow or orange color.
+-Displays max rupees, bombs and arrows with yellow or orange color.
 
-Extends throwing bombs to four instead of two.
+-Skip Intro on key press.
 
-Support for MSU audio tracks.
+-Extends throwing bombs to four instead of two.
 
-Support for enhanced aspect ratios of 16:9 or 16:10.
+-Support for MSU audio tracks.
 
-Switching current item with L/R keys.
+-Support for enhanced aspect ratios of 16:9 or 16:10.
 
-Reordering of inventory by pressing Y+Arrows.
+-Switching current item with L/R keys.
 
-Higher quality map screen.
+-Reordering of inventory by pressing `Y + Arrows`.
 
-Disable low health beep.
+-Cancel Bird Travel by pressing the `X` Key.
 
-Pick up items and destroy pots with Sword.
+-Higher quality map screen.
 
-Footer
-© 2022 GitHub, Inc.
-Footer navigation
-[Terms](https://docs.github.com/en/github/site-policy/github-terms-of-service)
-[Privacy](https://docs.github.com/en/github/site-policy/github-privacy-statement)
-[Security](https://github.com/security)
-[Status](https://www.githubstatus.com/)
-[Do](https://docs.github.com/)
+-Disable low health beep.
+
+-Pick up items and destroy pots with Sword.
+
+-16x game speed while holding `Tab`
