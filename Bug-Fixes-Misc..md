@@ -1,6 +1,6 @@
 These are optional fixes for bugs that are present in the vanilla game.
 
-To Enable or Disable them in `zelda.ini`
+Enable or Disable them in `zelda3.ini`
 
 - Link's gauntlet palette reverts to ungloved when you (1) open the overworld map (2) open the dungeon map and enter another room (3) get electrocuted (4) use the Ether medallion (5) get hit by rabbit beam
 
