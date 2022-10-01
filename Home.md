@@ -13,5 +13,6 @@ Welcome to the zelda3 wiki!
 
 
 
-![link computer](https://user-images.githubusercontent.com/114783946/193395718-71cad1dc-af04-4c43-bfb6-1fb21f2e6155.png)
+![link computer 2](https://user-images.githubusercontent.com/114783946/193421650-7158c7b6-5cd9-4457-8f70-e55ba10d6174.png)
+
 
