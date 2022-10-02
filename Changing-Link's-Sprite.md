@@ -42,6 +42,9 @@ click File>Import>PNG
 
 then File>SaveAs
 
+![Link color palette](https://user-images.githubusercontent.com/114783946/193434170-bd512f45-f22b-47aa-a17c-5f081fee3d90.jpg)
+
+
 
 
 
